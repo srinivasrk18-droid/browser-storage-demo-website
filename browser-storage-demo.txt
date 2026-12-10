@@ -1,0 +1,13 @@
+browser-storage-demo/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── service-worker.js
+│
+└── README.md

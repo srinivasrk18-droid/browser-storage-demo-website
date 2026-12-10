@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browser Storage Demo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Browser Storage Demonstration</h1>
+        <p>Explore Cache, Cookies, Local Storage and Session Storage</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Cookies -->
+        <section class="card">
+            <h2>1. Cookies</h2>
+            <p>Stores small amounts of data in the browser.</p>
+
+            <input type="text" id="cookieInput"
+                   placeholder="Enter your username">
+
+            <button onclick="saveCookie()">
+                Save Cookie
+            </button>
+
+            <button onclick="readCookie()">
+                Read Cookie
+            </button>
+
+            <button onclick="deleteCookie()">
+                Delete Cookie
+            </button>
+
+            <p id="cookieResult" class="result"></p>
+        </section>
+
+
+        <!-- Local Storage -->
+        <section class="card">
+            <h2>2. Local Storage</h2>
+            <p>Stores data persistently in the browser.</p>
+
+            <input type="text" id="localInput"
+                   placeholder="Enter your favorite color">
+
+            <button onclick="saveLocalStorage()">
+                Save Data
+            </button>
+
+            <button onclick="readLocalStorage()">
+                Read Data
+            </button>
+
+            <button onclick="deleteLocalStorage()">
+                Delete Data
+            </button>
+
+            <p id="localResult" class="result"></p>
+        </section>
+
+
+        <!-- Session Storage -->
+        <section class="card">
+            <h2>3. Session Storage</h2>
+            <p>Stores data for the current tab session.</p>
+
+            <input type="text" id="sessionInput"
+                   placeholder="Enter temporary data">
+
+            <button onclick="saveSessionStorage()">
+                Save Data
+            </button>
+
+            <button onclick="readSessionStorage()">
+                Read Data
+            </button>
+
+            <button onclick="deleteSessionStorage()">
+                Delete Data
+            </button>
+
+            <p id="sessionResult" class="result"></p>
+        </section>
+
+
+        <!-- Cache -->
+        <section class="card">
+            <h2>4. Browser Cache</h2>
+            <p>Uses the Cache API to store responses locally.</p>
+
+            <button onclick="cacheData()">
+                Cache Data
+            </button>
+
+            <button onclick="readCache()">
+                Read Cached Data
+            </button>
+
+            <button onclick="deleteCache()">
+                Clear Cache
+            </button>
+
+            <p id="cacheResult" class="result"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Browser Storage Learning Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
